@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Animated To-Do List</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <div class="app-container">
+        <header class="app-header">
+            <h1>My Tasks</h1>
+            <p>Stay organized, stay productive.</p>
+        </header>
+
+        <form id="task-form" class="task-form">
+            <input 
+                type="text" 
+                id="task-input" 
+                placeholder="e.g., Learn a new skill"
+                class="task-input"
+                autocomplete="off"
+            >
+            <button type="submit" class="add-button">Add</button>
+        </form>
+
+        <div id="task-list-container">
+            <ul id="task-list" class="task-list">
+                <!-- Tasks will be dynamically inserted here -->
+            </ul>
+            <div id="empty-state" class="empty-state hidden">
+                <svg class="empty-state-icon" fill="none" viewBox="0 0 24 24" stroke="currentColor">
+                    <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M9 12l2 2 4-4m6 2a9 9 0 11-18 0 9 9 0 0118 0z" />
+                </svg>
+                <h3>All tasks completed!</h3>
+                <p>Add a new task to get started.</p>
+            </div>
+        </div>
+        
+        <footer class="app-footer">
+            <p>Designed with ❤️ for you.</p>
+        </footer>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
